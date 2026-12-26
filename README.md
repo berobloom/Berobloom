@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  Cheesehead 🧀🇳🇱 · backend dev · reverse engineer · GBA porter
+  Cheesehead 🧀🇳🇱 · backend dev · reverse engineer
 </p>
 
 ---
@@ -67,7 +67,7 @@ Linux and in the browser through WebAssembly. It reads the original data files u
 
 `C` · `SDL2` · `Emscripten`
 
-## Decloud the cheap stuff
+## Decloud IoT devices
 
 Budget smart-home gear from LSC (Action), running fully local with no Tuya cloud and no phone app.
 

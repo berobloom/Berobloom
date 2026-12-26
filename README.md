@@ -8,6 +8,54 @@
 
 ---
 
+## Decomps
+
+I set up **[NL Retro Decomps](https://retrodecomps.nl)**, a home for fan decompilations of Dutch PC
+games from the CD-ROM years ([GitHub](https://github.com/NL-Retro-Decomps)). We rebuild a game's
+source code until it compiles to the same machine code as the original.
+Want to help? [Grachten Racer is open to contributors](https://github.com/NL-Retro-Decomps/grachtenracer/blob/main/CONTRIBUTING.md).
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/NL-Retro-Decomps/grachtenracer">
+        <img src="https://raw.githubusercontent.com/NL-Retro-Decomps/grachtenracer/main/web/grachtenweb/static/cover.jpg" alt="Box cover of Grachten Racer" height="200">
+      </a>
+      <br><b><a href="https://github.com/NL-Retro-Decomps/grachtenracer">grachtenracer</a></b>
+      <br><sub>Grachten Racer (Davilex, 2000, Windows)</sub>
+      <br><sub>NL Retro Decomps · in progress</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/NL-Retro-Decomps/redcat-rrr">
+        <img src="https://raw.githubusercontent.com/NL-Retro-Decomps/redcat-rrr/main/docs/media/rrr-race.gif" alt="A race in RedCat's Razende Rekenrace" height="200">
+      </a>
+      <br><b><a href="https://github.com/NL-Retro-Decomps/redcat-rrr">redcat-rrr</a></b>
+      <br><sub>RedCat's Razende Rekenrace (Davilex, 1996, DOS)</sub>
+      <br><sub>NL Retro Decomps · 100% matching · <a href="https://redcat-rrr.beroports.nl/">play in the browser</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/Berobloom/wacky-re">
+        <img src="https://raw.githubusercontent.com/Berobloom/wacky-re/main/docs/media/wacky-race.gif" alt="A race in Wacky Wheels" height="200">
+      </a>
+      <br><b><a href="https://github.com/Berobloom/wacky-re">wacky-re</a></b>
+      <br><sub>Wacky Wheels (Apogee, DOS)</sub>
+      <br><sub>all C functions matching</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/Berobloom/batterycheck-re">
+        <img src="https://raw.githubusercontent.com/Berobloom/batterycheck-re/main/docs/media/battery-walk.gif" alt="Batteryman runs and jumps through the first level of Battery Check" height="200">
+      </a>
+      <br><b><a href="https://github.com/Berobloom/batterycheck-re">batterycheck-re</a></b>
+      <br><sub>Battery Check (Orange Games, 1998, Windows)</sub>
+      <br><sub>in progress</sub>
+    </td>
+  </tr>
+</table>
+
+You need your own copy of each game.
+
 ## Retro ports
 
 DOS-era games running on a Game Boy Advance, built from open source engines and reconstructions.
@@ -38,34 +86,6 @@ You supply the original game data.
     </td>
   </tr>
 </table>
-
-## Reverse engineering
-
-<p align="center">
-  <a href="https://github.com/Berobloom/a2racer2-re">
-    <img src="https://raw.githubusercontent.com/Berobloom/a2racer2-re/main/docs/media/police.gif" alt="A2 Racer II port: a police car joins the chase under a bridge" width="480">
-  </a>
-</p>
-
-**[a2racer2-re](https://github.com/Berobloom/a2racer2-re)**: a study of the 1998 Dutch
-racer **A2 Racer II**, worked out from its binaries, plus a new engine in C (SDL2, OpenGL)
-that plays the whole game on Linux and in the browser through WebAssembly.
-It reads the original data files unchanged.
-
-`C` · `SDL2` · `OpenGL` · `Emscripten`
-
-<p align="center">
-  <a href="https://github.com/Berobloom/redcat-rrr-re">
-    <img src="https://raw.githubusercontent.com/Berobloom/redcat-rrr-re/main/docs/media/redcat-race.gif" alt="RedCat's Razende Rekenrace port: the start lights go out, Brutus and Snitch pull away, and RedCat drives down the canyon" width="400">
-  </a>
-</p>
-
-**[redcat-rrr-re](https://github.com/Berobloom/redcat-rrr-re)**: a study of the 1996 Dutch DOS
-game **RedCat's Razende Rekenrace** (Davilex), a racing game for primary-school arithmetic,
-worked out from its executables, plus a new engine in C (SDL2) that plays the whole round on
-Linux and in the browser through WebAssembly. It reads the original data files unchanged.
-
-`C` · `SDL2` · `Emscripten`
 
 ## Decloud IoT devices
 

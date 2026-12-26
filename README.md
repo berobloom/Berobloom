@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  Cheesehead 🧀🇳🇱 · backend dev · reverse engineer
+  Cheesehead 🧀🇳🇱 · DevOps engineer · reverse engineer
 </p>
 
 ---

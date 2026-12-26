@@ -13,21 +13,21 @@
 I set up **[NL Retro Decomps](https://retrodecomps.nl)**, a home for fan decompilations of Dutch PC
 games from the CD-ROM years ([GitHub](https://github.com/NL-Retro-Decomps)). We rebuild a game's
 source code until it compiles to the same machine code as the original.
-Want to help? [Grachten Racer is open to contributors](https://github.com/NL-Retro-Decomps/grachtenracer/blob/main/CONTRIBUTING.md).
+Want to help? Start with the [contributing guide](https://github.com/NL-Retro-Decomps/.github/blob/main/CONTRIBUTING.md).
 
 <table>
   <tr>
     <td align="center" width="50%">
       <a href="https://github.com/NL-Retro-Decomps/grachtenracer">
-        <img src="https://raw.githubusercontent.com/NL-Retro-Decomps/grachtenracer/main/web/grachtenweb/static/cover.jpg" alt="Box cover of Grachten Racer" height="200">
+        <img src="grachtenracer-progress.svg" alt="GrachtenRacer.exe: 100% matching" height="200">
       </a>
       <br><b><a href="https://github.com/NL-Retro-Decomps/grachtenracer">grachtenracer</a></b>
       <br><sub>Grachten Racer (Davilex, 2000, Windows)</sub>
-      <br><sub>NL Retro Decomps · in progress</sub>
+      <br><sub>NL Retro Decomps · 100% matching · <a href="https://grachtenracer.retrodecomps.nl/play">play in the browser</a></sub>
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/NL-Retro-Decomps/redcat-rrr">
-        <img src="https://raw.githubusercontent.com/NL-Retro-Decomps/redcat-rrr/main/docs/media/rrr-race.gif" alt="A race in RedCat's Razende Rekenrace" height="200">
+        <img src="https://raw.githubusercontent.com/NL-Retro-Decomps/redcat-rrr/main/docs/progress/RRRPROGRESS.SVG" alt="RRR.EXE: matching progress" height="200">
       </a>
       <br><b><a href="https://github.com/NL-Retro-Decomps/redcat-rrr">redcat-rrr</a></b>
       <br><sub>RedCat's Razende Rekenrace (Davilex, 1996, DOS)</sub>
@@ -37,7 +37,7 @@ Want to help? [Grachten Racer is open to contributors](https://github.com/NL-Ret
   <tr>
     <td align="center" width="50%">
       <a href="https://github.com/Berobloom/wacky-re">
-        <img src="https://raw.githubusercontent.com/Berobloom/wacky-re/main/docs/media/wacky-race.gif" alt="A race in Wacky Wheels" height="200">
+        <img src="https://raw.githubusercontent.com/Berobloom/wacky-re/main/docs/WWPROGRESS.SVG" alt="WW.EXE: matching progress" height="200">
       </a>
       <br><b><a href="https://github.com/Berobloom/wacky-re">wacky-re</a></b>
       <br><sub>Wacky Wheels (Apogee, DOS)</sub>
@@ -45,7 +45,7 @@ Want to help? [Grachten Racer is open to contributors](https://github.com/NL-Ret
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/Berobloom/batterycheck-re">
-        <img src="https://raw.githubusercontent.com/Berobloom/batterycheck-re/main/docs/media/battery-walk.gif" alt="Batteryman runs and jumps through the first level of Battery Check" height="200">
+        <img src="https://raw.githubusercontent.com/Berobloom/batterycheck-re/main/docs/BATTERYPROGRESS.SVG" alt="Battery.exe: matching progress" height="200">
       </a>
       <br><b><a href="https://github.com/Berobloom/batterycheck-re">batterycheck-re</a></b>
       <br><sub>Battery Check (Orange Games, 1998, Windows)</sub>

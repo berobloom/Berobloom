@@ -44,12 +44,12 @@ Want to help? Start with the [contributing guide](https://github.com/NL-Retro-De
       <br><sub>all C functions matching</sub>
     </td>
     <td align="center" width="50%">
-      <a href="https://github.com/Berobloom/batterycheck-re">
-        <img src="https://raw.githubusercontent.com/Berobloom/batterycheck-re/main/docs/BATTERYPROGRESS.SVG" alt="Battery.exe: matching progress" height="200">
+      <a href="https://github.com/NL-Retro-Decomps/batterycheck">
+        <img src="https://raw.githubusercontent.com/NL-Retro-Decomps/batterycheck/main/docs/progress/BATTERYPROGRESS.SVG" alt="Battery.exe: matching progress" height="200">
       </a>
-      <br><b><a href="https://github.com/Berobloom/batterycheck-re">batterycheck-re</a></b>
+      <br><b><a href="https://github.com/NL-Retro-Decomps/batterycheck">batterycheck</a></b>
       <br><sub>Battery Check (Orange Games, 1998, Windows)</sub>
-      <br><sub>in progress</sub>
+      <br><sub>NL Retro Decomps · in progress</sub>
     </td>
   </tr>
 </table>
